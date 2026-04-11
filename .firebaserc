@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "beyond-ai-web",
+    "main": "beyond-ai-web"
+  },
+  "targets": {},
+  "etags": {}
+}
